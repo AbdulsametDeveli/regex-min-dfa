@@ -112,7 +112,7 @@ kod/
   cizim.py         Graphviz çıktısı
 ```
 
-## Hakkında
+## Geliştirenler
 
-BIL 305 Biçimsel Diller ve Otomatlar dersi için üç kişilik grup projesi olarak
-hazırlandı.
+[Abdulsamet Develi](https://github.com/AbdulsametDeveli), Furkan Kılıç ve Enes Çatalca.
+BIL 305 Biçimsel Diller ve Otomatlar dersi için grup projesi olarak hazırlandı.
