@@ -114,5 +114,6 @@ kod/
 
 ## Geliştirenler
 
-[Abdulsamet Develi](https://github.com/AbdulsametDeveli), Furkan Kılıç ve Enes Çatalca.
+[Abdulsamet Develi](https://github.com/AbdulsametDeveli), [Furkan Kılıç](https://github.com/Furkannkilic)
+ve [Enes Çatalca](https://github.com/EnesCatalca).
 BIL 305 Biçimsel Diller ve Otomatlar dersi için grup projesi olarak hazırlandı.
